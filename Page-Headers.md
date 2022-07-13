@@ -39,5 +39,5 @@ We have added a navbar class from bootstrap as follows:
 ![image](https://user-images.githubusercontent.com/30558501/178816467-cb01cb56-a454-4326-847e-88882e0fbb07.png)
 
 _**Notes:**_
-* Use `btn-sm` in the headers.
-* You can adjust the button with `px-3` in order to lengthen the button.
+> * Use `btn-sm` in the headers.
+> * You can adjust the button with `px-3` in order to lengthen the button.
