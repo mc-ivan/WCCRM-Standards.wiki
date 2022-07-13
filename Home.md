@@ -1,5 +1,4 @@
 # **Standards of WCCRM Components**
 
 
-![image](https://user-images.githubusercontent.com/30558501/178829120-e61f145c-9abe-4c6d-b47c-2a9f5583fc41.png)
-
+![image](https://user-images.githubusercontent.com/30558501/178831178-b5d22cf0-a653-4342-96f2-4fbb40fbf74a.png)
