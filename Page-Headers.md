@@ -32,7 +32,7 @@
 ![image](https://user-images.githubusercontent.com/30558501/178815133-6cc4ca9d-26da-4780-8b78-aab7d4a09f94.png)
 
 We have added a navbar class from bootstrap as follows:
-1. Here you can set the icon and the Title. See 3, 4, and 5 in the screenshot above. Also here for the mobile feature you need to truncate the title. E.g. `text-truncate col-6 col-md-9`
+1. Here you can set the icon and the Title. See 3, 4, and 5 in the screenshot above. Also, here for the mobile feature you need to truncate the title. E.g. `text-truncate col-6 col-md-9`
 2. In this section (`form-inline`), you can add the buttons which will be aligned to the right. See 6, and 7 in the screenshot above.
 
 **Result:**
